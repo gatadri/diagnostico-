@@ -1,0 +1,12 @@
+def sol():
+    k = int(input("Ingresa el valor de k: "))
+    
+    p = k * (k + 1) // 2
+    d = k // 2
+    
+    o = d * (d + 1)
+    r = p - o
+    
+    print(r)
+
+sol()
